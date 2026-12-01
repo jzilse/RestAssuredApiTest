@@ -8,7 +8,7 @@ public class ViaCepApiTest {
     public void BuscarCep(){
         given()
                 .when()
-                .get("https://viacep.com.br/ws/01001000/json/")
+                    .get("https://viacep.com.br/ws/01001000/json/")
                 .then()
                 .statusCode(200)
                 .body("uf", is("SP"));

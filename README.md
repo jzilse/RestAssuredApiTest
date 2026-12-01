@@ -34,5 +34,6 @@ Biblioteca de Asserções: Hamcrest Matchers
 | `ViaCepApiTest` | ViaCEP | Consulta de CEP válido (`GET /ws/01001000/json/`) e validação da Unidade Federativa (`uf`). |
 | `UsersApiTest` | JSONPlaceholder | Consulta de usuário (`GET /users/1`) e validação de atributos de perfil (`name`, `email` e `address`). |
 | `ProductsJsonValidationTest` | DummyJSON | Consulta de produto (`GET /products/1`), validação de preço (`greaterThan`), tamanho e chaves de objeto aninhado (`dimensions`) e itens de lista (`tags`). |
+| `SuitTestesContrato` | PokéAPI | Validação completa de recurso (`GET /api/v2/pokemon/pikachu` — status `200`, campos simples, `base_experience > 100`, objeto aninhado `species.name`, listas `abilities` e `types`), verificação de coleção raiz (`GET /api/v2/type` — itens e tamanho `20`) e cenário negativo (`GET /api/v2/pokemon/kurama` — status `404` e mensagem `"Not Found"`). |
 
 ## Desenvolvido por Jzilse
